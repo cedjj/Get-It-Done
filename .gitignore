@@ -1,4 +1,10 @@
 data/gid_cases-001.csv 
 data/claims_claims.csv
-data/gid_case_closure_survey.csv
 data/referral data for UCSD-2026-11-02-23-09-16.csv
+data/public-attachments-cases.csv.gz
+data/associated_claims_15.0_m.csv
+data/eligible_claims.csv
+data/cases_2026_11_16.csv
+data/cases_type.csv
+data/gid_cases_filtered.csv.gz
+data/gid_cases.csv.gz
