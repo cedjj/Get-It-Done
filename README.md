@@ -138,11 +138,10 @@ These datasets support the identification, labeling, and analysis of potentially
 | 12 | `exact_agreement_cases.csv` | Labeled test data where descrption doesn't match original type and eventutally was resolved in a different deparment. | Analysis-derived dataset. | Yes: `data/exact_agreement_cases.csv` |
 | 13 | `category_matched_common_support.csv` | Labeled training data of reports matched by category | Analysis-derived dataset. | Yes: `data/category_matched_common_support.csv` |
 | 14 | `labeled_routing_dataset.csv` | Labeled dataset with a mix of correctly routed and misrouted cases. | Analysis-derived dataset. | Yes: `data/labeled_routing_dataset.csv` |
-| 15 | `labeled_routing_dataset_all.csv` | Expanded routing dataset,  containing all eligible labeled cases rather than a filtered subset. | Analysis-derived dataset. | Yes: `data/labeled_routing_dataset_all.csv` |
-| 16 | `mishandled_cases_data.csv` | Case-level data for identified mishandled cases. | Analysis-derived dataset. | Yes: `data/mishandled_cases_data.csv` |
-| 17 | `mishandled_cases_targets.csv` | Target labels associated with the mishandled cases dataset. | Analysis-derived dataset. | Yes: `data/mishandled_cases_targets.csv` |
-| 18 | `resolved_cases_data-2.csv` | Case-level data for resolved cases, used as a comparison group. | Analysis-derived dataset. | Yes: `data/resolved_cases_data-2.csv` |
-| 19 | `resolved_cases_targets-2.csv` | Target labels associated with the resolved cases dataset. | Analysis-derived dataset. | Yes: `data/resolved_cases_targets-2.csv` |
+| 15 | `mishandled_cases_data.csv` | Case-level data for identified mishandled cases. | Analysis-derived dataset. | Yes: `data/mishandled_cases_data.csv` |
+| 16 | `mishandled_cases_targets.csv` | Target labels associated with the mishandled cases dataset. | Analysis-derived dataset. | Yes: `data/mishandled_cases_targets.csv` |
+| 17 | `resolved_cases_data-2.csv` | Case-level data for resolved cases, used as a comparison group. | Analysis-derived dataset. | Yes: `data/resolved_cases_data-2.csv` |
+| 18 | `resolved_cases_targets-2.csv` | Target labels associated with the resolved cases dataset. | Analysis-derived dataset. | Yes: `data/resolved_cases_targets-2.csv` |
 
 ---
 
