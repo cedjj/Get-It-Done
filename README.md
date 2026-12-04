@@ -164,12 +164,11 @@ All notebooks are located in `notebooks/`. Run each notebook from top to bottom.
 | 1 | `data-sanity-check.ipynb` | Performs initial data validation and sanity checks to examine dataset structure, missing values, duplicates, and data consistency. | 1, 2, 3, 5, 6 | No | Kai Arizabal |
 | 2 | `gid_intake_rework_analysis.ipynb` | Explores the `Case Reason` field and compares administrative closure times for cases with and without the `Send back to intake` label. | 5 | Yes | Christian Kumagai |
 | 3 | `img-link-eda.ipynb` | Merges photo attachments with Get It Done cases and explores the resulting `img_link` column. | 1, 2, 3 | No | Cedric Jeng |
-| 4 | `internal-referrals-eda.ipynb` | Explores internal referrals, referral frequency, and their relationship with case resolution times. | 1, 2, 5, 6 | Yes | Kai Arizabal |
-| 5 | `join_claims.ipynb` | Joins publicly available Get It Done cases with City liability claims to identify potentially associated claims. | 1, 2, 8 | No | Kai Arizabal |
-| 6 | `public-data-eda.ipynb` | Cleans and performs exploratory data analysis (EDA) on publicly available Get It Done case records. | 1, 2 | Yes | Kai Arizabal |
-| 7 | `referrals-data-eda.ipynb` | Merges public and private Get It Done case records with referral data and explores the resulting referral dataset. | 1, 2, 5, 6 | Yes | Kai Arizabal |
-| 8 | `resolved-cases.ipynb` | Analyzes resolved Get It Done cases alongside closure survey and referral information; also loads the category-matched comparison dataset. | 1, 6, 10, 13 | Yes | Kai Arizabal |
-| 9 | `statement-data-analysis.ipynb` | Combines claim associations, case-type information, and labeled routing datasets to examine potentially misrouted cases and associated liability claims. | 1, 2, 7, 9, 11, 12, 14 | No | Kai Arizabal, Cedric Jeng |
+| 4 | `join_claims.ipynb` | Joins publicly available Get It Done cases with City liability claims to identify potentially associated claims. | 1, 2, 8 | No | Kai Arizabal |
+| 5 | `public-data-eda.ipynb` | Cleans and performs exploratory data analysis (EDA) on publicly available Get It Done case records. | 1, 2 | Yes | Kai Arizabal |
+| 6 | `referrals-data-eda.ipynb` | Merges public and private Get It Done case records with referral data and explores internal referrals, referral frequency, and their relationship with case resolution times.. | 1, 2, 5, 6 | Yes | Kai Arizabal |
+| 7 | `resolved-cases.ipynb` | Analyzes resolved Get It Done cases alongside closure survey and referral information; also loads the category-matched comparison dataset. | 1, 6, 10, 13 | Yes | Kai Arizabal |
+| 8 | `statement-data-analysis.ipynb` | Combines claim associations, case-type information, and labeled routing datasets to examine potentially misrouted cases and associated liability claims. | 1, 2, 7, 9, 11, 12, 14 | No | Kai Arizabal, Cedric Jeng |
 
 *Input numbers refer to the numbered datasets in the Data section. The table lists files actually read by each notebook; files merely assigned to a path variable but not loaded are not counted. 
 
