@@ -9,3 +9,5 @@ data/cases_type.csv
 data/gid_cases_filtered.csv.gz
 data/gid_cases.csv.gz
 data/labeled_routing_dataset_all.csv
+data/labeled_routing_dataset.csv
+data/category_matched_common_support.csv
